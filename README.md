@@ -1,6 +1,6 @@
 # CXS-BirdNest
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22202440.svg)](https://doi.org/10.5281/zenodo.22202440)
+**Dataset DOI:** [10.5281/zenodo.22202440](https://doi.org/10.5281/zenodo.22202440)
 
 [中文说明 / Chinese](README_zh-CN.md)
 
